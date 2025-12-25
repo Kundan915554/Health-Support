@@ -1,0 +1,168 @@
+/* ========== GLOBAL ========== */
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#e0f2fe;
+}
+
+/* ========== MAIN CARD ========== */
+.card{
+  max-width:1100px;
+  margin:20px auto;
+  background:white;
+  border-radius:20px;
+  display:flex;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.left{
+  flex:1;
+  padding:25px;
+}
+
+.brand{
+  color:#0284c7;
+  margin:0;
+}
+
+h1{
+  margin:5px 0;
+}
+h1 span{
+  color:#0284c7;
+}
+
+select{
+  padding:8px;
+  border-radius:8px;
+  margin:10px 0;
+}
+
+.tabs button{
+  margin:5px 3px;
+  padding:8px 14px;
+  border-radius:20px;
+  border:none;
+  cursor:pointer;
+  background:#bae6fd;
+}
+
+.emergency{
+  background:#ef4444;
+  color:white;
+}
+
+.section{
+  display:grid;
+  gap:10px;
+  margin-top:10px;
+}
+
+.section button{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  background:#f0f9ff;
+  cursor:pointer;
+}
+
+.hidden{
+  display:none;
+}
+
+#result{
+  background:#e0f2fe;
+  padding:15px;
+  margin-top:15px;
+  border-radius:12px;
+}
+
+.voice{
+  margin-top:15px;
+  display:flex;
+  gap:10px;
+}
+
+.voice button{
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  background:#0284c7;
+  color:white;
+}
+
+.right{
+  width:40%;
+  background:#0284c7;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.right img{
+  width:90%;
+  border-radius:20px;
+}
+
+/* ========== FOOTER CONTACT ========== */
+.contact-footer{
+  background:#72bbb6;
+  color:white;
+  padding:40px 20px 10px;
+}
+
+.footer-container{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-form,
+.footer-info{
+  flex:1;
+  min-width:280px;
+}
+
+.footer-form .row{
+  display:flex;
+  gap:10px;
+  margin-bottom:10px;
+}
+
+.footer-form input,
+.footer-form textarea{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+}
+
+.footer-form textarea{
+  height:80px;
+  resize:none;
+}
+
+.footer-form button{
+  margin-top:10px;
+  padding:10px 20px;
+  background:#fca5a5;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.social{
+  display:flex;
+  gap:15px;
+  cursor:pointer;
+}
+
+.footer-bottom{
+  text-align:center;
+  font-size:13px;
+  margin-top:30px;
+  opacity:0.8;
+}

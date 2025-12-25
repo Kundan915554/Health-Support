@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Health Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="k2.css">
+</head>
+<body>
+
+<!-- ================= HEADER / MAIN CARD ================= -->
+<div class="card">
+
+  <!-- LEFT SECTION -->
+  <div class="left">
+    <!--<h4 class="brand">Salford & Co.</h4> -->
+    <h1>HEALTH <span>SUPPORT</span></h1>
+    <p id="subtitle"></p>
+
+    <select id="languageSelect">
+      <option value="en">English</option>
+      <option value="hi">हिंदी</option>
+    </select>
+
+    <div class="tabs">
+      <button id="tabGeneral"></button>
+      <button id="tabStomach"></button>
+      <button id="tabHead"></button>
+      <button id="tabEmergency" class="emergency"></button>
+    </div>
+
+    <div id="general" class="section"></div>
+    <div id="stomach" class="section hidden"></div>
+    <div id="head" class="section hidden"></div>
+    <div id="emergency" class="section hidden"></div>
+
+    <div id="result" class="hidden"></div>
+
+    <div class="voice">
+      <button id="listenBtn"><span id="listenText"></span></button>
+      <button id="stopBtn"><span id="stopText"></span></button>
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="right">
+    <img src="health.jpg" alt="Medical Care">
+  </div>
+</div>
+
+<!-- ================= FOOTER CONTACT SECTION ================= -->
+<footer class="contact-footer">
+
+  <div class="footer-container">
+
+    <!-- FORM -->
+    <div class="footer-form">
+      <h2>Just say Hello!</h2>
+      <p>Let us know more about you</p>
+
+      <form id="contactForm">
+        <div class="row">
+          <input type="text" placeholder="First Name" required>
+          <input type="text" placeholder="Last Name">
+        </div>
+
+        <div class="row">
+          <input type="email" placeholder="Mail" required>
+          <input type="tel" placeholder="Phone">
+        </div>
+
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="footer-info">
+      <h3>Contact Information</h3>
+      <p>📍 77 Baker Street<br>Bandung, Indonesia</p>
+      <p>📞 +62 81 334 61 00</p>
+      <p>🕒 Mon – Fri : 09:00 AM – 05:00 PM</p>
+
+      <h4>Follow Us</h4>
+      <div class="social">
+        <span>Facebook</span>
+        <span>Instagram</span>
+        <span>Vimeo</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom" id="footerText"></div>
+</footer>
+
+<script src="k3.js"></script>
+</body>
+</html>
